@@ -1,0 +1,35 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Simple client-only email capture on landing page",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Add a prominent, client-only email capture form to the landing page with basic validation and inline success state, without sending or storing data.",
+      "acceptanceCriteria": [
+        "Landing page displays an email-capture form with exactly one email input and a submit button.",
+        "Submitting with an invalid email shows a clear inline validation error and does not show the success state.",
+        "Submitting with a valid email shows a thank-you/success confirmation state.",
+        "No backend canister methods are added/used for email capture; no persistence is introduced (no localStorage/DB).",
+        "Email capture styling matches the existing green + dark-tech theme and remains mobile responsive."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useEmailCapture.ts",
+          "operation": "create",
+          "description": "Create a small client-only state/validation hook for a single email field (basic email validation, inline error state, submitting state, and success/thank-you state) with no persistence and no backend usage."
+        },
+        {
+          "path": "frontend/src/components/landing/EmailCaptureInline.tsx",
+          "operation": "create",
+          "description": "Create an inline email-capture UI component that uses shadcn-ui Input and Button to provide exactly one email input, a submit action, inline validation error messaging, and an inline thank-you/success confirmation state. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/landing/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Wire the new EmailCaptureInline component into a prominent location within the existing Hero section content (near the primary CTA) without changing the landing page section order; ensure responsive layout and styling consistent with the green + dark-tech theme. Verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

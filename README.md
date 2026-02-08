@@ -1,2 +1,3 @@
-# people-powered-carbon-marketplace
-Exported from Caffeine project: People Powered Carbon Marketplace
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

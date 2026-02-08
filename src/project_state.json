@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Build an MVP-style, high-conversion landing website for the climate-tech platform “People Powered Carbon Marketplace,” targeted at investors, ESG corporates, climate partners, and early users, with a modern SaaS aesthetic and real (non-placeholder) content.",
+  "architectural_notes": [
+    "Tone: professional, futuristic, trustworthy, inspiring, impact-driven (Stripe + Tesla-like).",
+    "Design: clean minimal layout; green + dark tech palette; modern SaaS UI feel; large bold headings; mobile responsive.",
+    "UX: smooth scroll animations/transitions; impact stats counters; clean professional iconography."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-build-a-single-page-mobile-responsive-landing-website-for-the-climate-tech-platform-people-powered-carbon-marketplace-with-the-full-section-structure-and-english-copy-provided-by-the-user-no-placeholder-text-sections-must-appear-in-this-order-1-hero-2-problem-3-opportunity-4-solution-visual-flow-5-technology-6-business-model-7-why-we-win-8-vision-call-to-action",
+      "title": "Build a single-page, mobile-responsive landing website for the climate-tech platform “People Powered Carbon Marketplace” with the full section structure and English copy provided by the user (no placeholder text). Sections must appear in this order: (1) Hero, (2) Problem, (3) Opportunity, (4) Solution (visual flow), (5) Technology, (6) Business Model, (7) Why We Win, (8) Vision / Call to Action.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-modern-visual-theme-consistent-with-professional-futuristic-trustworthy-inspiring-impact-driven-clean-minimal-layout-green-dark-tech-palette-large-bold-headings-modern-saas-ui-feel-consistent-spacing-and-typography-across-all-sections-avoid-blue-purple-as-primary-brand-colors",
+      "title": "Apply a coherent, modern visual theme consistent with: professional, futuristic, trustworthy, inspiring, impact-driven; clean minimal layout; green + dark tech palette; large bold headings; modern SaaS UI feel; consistent spacing and typography across all sections. Avoid blue/purple as primary brand colors.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-smooth-scroll-navigation-and-transitions-add-a-top-navigation-or-sticky-header-with-anchors-to-each-section-smooth-scrolling-on-click-and-subtle-scroll-triggered-entrance-animations-for-major-section-blocks-respect-reduced-motion-user-preference",
+      "title": "Implement smooth-scroll navigation and transitions: add a top navigation (or sticky header) with anchors to each section, smooth scrolling on click, and subtle scroll-triggered entrance animations for major section blocks (respect reduced-motion user preference).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-impact-stats-counter-strip-section-can-be-integrated-into-hero-or-opportunity-that-animates-numeric-counters-on-first-view-using-the-provided-figures-250m-households-60m-msmes-250b-by-2030-global-carbon-market",
+      "title": "Create an “Impact stats” counter strip/section (can be integrated into Hero or Opportunity) that animates numeric counters on first view using the provided figures: 250M+ households, 60M+ MSMEs, $250B+ by 2030 (global carbon market).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-solution-section-visual-flow-as-a-clear-visual-stepper-flow-diagram-individuals-msmes-verified-carbon-credits-corporate-buyers-with-supporting-bullets-simple-onboarding-automated-verification-instant-monetization-use-clean-icons-and-a-modern-saas-style-card-step-layout",
+      "title": "Implement the “Solution Section (Visual Flow)” as a clear visual stepper/flow diagram: “Individuals & MSMEs → Verified Carbon Credits → Corporate Buyers” with supporting bullets: simple onboarding, automated verification, instant monetization. Use clean icons and a modern SaaS-style card/step layout.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-conversion-focused-ctas-as-specified-primary-cta-button-in-the-hero-join-the-climate-economy-and-final-vision-cta-area-containing-powering-the-world-s-largest-climate-workforce-plus-three-ctas-partner-pilot-invest-ctas-should-open-a-simple-on-page-contact-modal-or-jump-to-a-contact-section-with-a-minimal-form-name-email-organization-message-that-does-not-require-backend-storage",
+      "title": "Add conversion-focused CTAs as specified: primary CTA button in the Hero (“Join the Climate Economy”) and final Vision/CTA area containing “Powering the World’s Largest Climate Workforce” plus three CTAs: Partner, Pilot, Invest. CTAs should open a simple on-page contact modal or jump to a contact section with a minimal form (name, email, organization, message) that does not require backend storage.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-professional-footer-containing-the-product-name-people-powered-carbon-marketplace-a-concise-mission-one-liner-aligned-with-the-site-tone-and-basic-navigation-links-to-the-sections-include-a-small-disclaimer-line-that-the-site-is-an-mvp-without-undermining-credibility",
+      "title": "Add a professional footer containing the product name (“People Powered Carbon Marketplace”), a concise mission/one-liner aligned with the site tone, and basic navigation links to the sections. Include a small disclaimer line that the site is an MVP (without undermining credibility).",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-brand-assets-to-the-frontend-and-use-them-in-the-ui-include-a-logo-and-an-abstract-climate-tech-hero-background-image-store-generated-images-under-frontend-public-assets-generated-and-reference-them-directly-from-the-frontend-no-backend-image-serving",
+      "title": "Add generated static brand assets to the frontend and use them in the UI: include a logo and an abstract climate-tech hero background image. Store generated images under frontend/public/assets/generated and reference them directly from the frontend (no backend image serving).",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-email-capture-ui-to-the-landing-page-for-collecting-early-investor-partner-interest-that-does-not-send-emails-and-does-not-store-data-the-ui-must-include-a-single-email-input-basic-email-validation-a-submit-action-and-an-inline-success-thank-you-confirmation-state-client-only-place-it-in-a-prominent-location-on-the-landing-page-e-g-within-the-hero-section-near-the-primary-cta-and-or-near-the-bottom-before-the-footer-without-disrupting-the-existing-section-order",
+      "title": "Add an email-capture UI to the landing page for collecting early investor/partner interest that does not send emails and does not store data. The UI must include a single email input, basic email validation, a submit action, and an inline success/thank-you confirmation state (client-only). Place it in a prominent location on the landing page (e.g., within the Hero section near the primary CTA and/or near the bottom before the footer) without disrupting the existing section order.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Design and build a modern, mobile-responsive, high-conversion landing page for “People Powered Carbon Marketplace” with specified sections (Hero, Problem, Opportunity, Solution flow, Technology, Business Model, Why We Win, Vision/CTA) and real content.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add modern UI polish: green + dark tech palette, clean minimal layout, large bold headings, smooth scroll animations/transitions, clean icons, and impact stats counters.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add an email capture UI (simple on-page email field) for early investor/partner lead collection; no backend storage required (show a thank-you confirmation).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "People Powered Carbon Marketplace",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

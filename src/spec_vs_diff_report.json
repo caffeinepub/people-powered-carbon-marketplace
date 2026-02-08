@@ -1,0 +1,25 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T17:53:14.906Z",
+  "summary": "REQ-9 appears implemented: a client-only email capture form was added to the landing page Hero section with a single email input, submit button, inline validation error, and an inline thank-you success state. No backend/persistence changes are evidenced in the diff summary.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Simulated async submission behavior (\"Submitting...\" state with ~800ms timeout) and automatic reset of success state/email after 5 seconds.",
+      "reason": "REQ-9 requires a submit action with validation and a success/thank-you state, but does not request simulated delay/loading state or auto-reset behavior.",
+      "evidence": [
+        "frontend/src/hooks/useEmailCapture.ts",
+        "frontend/src/components/landing/EmailCaptureInline.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.84,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/landing/EmailCaptureInline.tsx",
+    "frontend/src/components/landing/sections/HeroSection.tsx",
+    "frontend/src/hooks/useEmailCapture.ts",
+    "project_state.json"
+  ]
+}

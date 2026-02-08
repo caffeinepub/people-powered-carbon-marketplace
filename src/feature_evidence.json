@@ -1,0 +1,25 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-an-email-capture-ui-to-the-landing-page-for-collecting-early-investor-partner-interest-that-does-not-send-emails-and-does-not-store-data-the-ui-must-include-a-single-email-input-basic-email-validation-a-submit-action-and-an-inline-success-thank-you-confirmation-state-client-only-place-it-in-a-prominent-location-on-the-landing-page-e-g-within-the-hero-section-near-the-primary-cta-and-or-near-the-bottom-before-the-footer-without-disrupting-the-existing-section-order",
+      "featureTitle": "Add an email-capture UI to the landing page for collecting early investor/partner interest that does not send emails and does not store data. The UI must include a single email input, basic email validation, a submit action, and an inline success/thank-you confirmation state (client-only). Place it in a prominent location on the landing page (e.g., within the Hero section near the primary CTA and/or near the bottom before the footer) without disrupting the existing section order.",
+      "files": [
+        "frontend/src/components/landing/EmailCaptureInline.tsx",
+        "frontend/src/components/landing/sections/HeroSection.tsx",
+        "frontend/src/hooks/useEmailCapture.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

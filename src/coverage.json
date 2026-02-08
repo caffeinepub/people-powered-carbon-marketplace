@@ -1,0 +1,44 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T17:53:14.908Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-9",
+        "summary": "Add an email-capture UI to the landing page for collecting early investor/partner interest that does not send emails and does not store data. The UI must include a single email input, basic email validation, a submit action, and an inline success/thank-you confirmation state (client-only). Place it in a prominent location on the landing page (e.g., within the Hero section near the primary CTA and/or near the bottom before the footer) without disrupting the existing section order.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/hooks/useEmailCapture.ts",
+          "frontend/src/components/landing/EmailCaptureInline.tsx",
+          "frontend/src/components/landing/sections/HeroSection.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/hooks/useEmailCapture.ts",
+          "frontend/src/components/landing/EmailCaptureInline.tsx",
+          "frontend/src/components/landing/sections/HeroSection.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/components/landing/EmailCaptureInline.tsx",
+    "frontend/src/components/landing/sections/HeroSection.tsx",
+    "frontend/src/hooks/useEmailCapture.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

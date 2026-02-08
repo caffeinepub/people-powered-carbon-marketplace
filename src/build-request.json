@@ -1,0 +1,50 @@
+{
+  "kind": "build_request",
+  "title": "Add simple on-page email capture (no backend) for early leads",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Add an email-capture UI to the landing page for collecting early investor/partner interest that does not send emails and does not store data. The UI must include a single email input, basic email validation, a submit action, and an inline success/thank-you confirmation state (client-only). Place it in a prominent location on the landing page (e.g., within the Hero section near the primary CTA and/or near the bottom before the footer) without disrupting the existing section order.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "I want the email capture"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Landing page displays an email-capture form with exactly one email input and a submit button.",
+        "Submitting with an invalid email shows a clear inline validation error and does not show the success state.",
+        "Submitting with a valid email shows a thank-you/success confirmation state.",
+        "No backend canister methods are added/used for email capture; no persistence is introduced (no localStorage/DB).",
+        "Email capture styling matches the existing green + dark-tech theme and remains mobile responsive."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or anything under frontend/src/components/ui (compose existing UI components instead).",
+    "Backend must remain a single Motoko actor; do not add email-sending or external integrations."
+  ],
+  "nonGoals": [
+    "Implementing actual email delivery/sending.",
+    "Storing captured emails server-side or in stable memory.",
+    "Adding third-party email marketing integrations (e.g., Mailchimp, SendGrid)."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
